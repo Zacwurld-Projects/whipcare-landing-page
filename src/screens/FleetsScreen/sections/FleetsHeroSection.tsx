@@ -138,7 +138,7 @@ export const FleetsHeroSection = () => {
                   width={118}
                 />
                 <span className="font-inter-title-1-medium font-[number:var(--inter-title-1-medium-font-weight)] text-sm leading-[var(--inter-title-1-medium-line-height)] tracking-[var(--inter-title-1-medium-letter-spacing)] text-[#5a1800] [font-style:var(--inter-title-1-medium-font-style)] sm:text-[length:var(--inter-title-1-medium-font-size)]">
-                  Join 100+ Businesses
+                  Fleet access coming soon
                 </span>
               </div>
 
@@ -161,11 +161,11 @@ export const FleetsHeroSection = () => {
               className="h-auto w-full max-w-[320px] rounded-lg bg-[#701e00] px-6 py-3.5 hover:bg-[#5a1800] sm:w-auto"
             >
               <Link
-                href="/coming-soon"
+                href="/contact"
                 onClick={() => trackGa4Event("create_account")}
               >
                 <span className="font-inter-title-1-semibold font-[number:var(--inter-title-1-semibold-font-weight)] text-[length:var(--inter-title-1-semibold-font-size)] leading-[var(--inter-title-1-semibold-line-height)] tracking-[var(--inter-title-1-semibold-letter-spacing)] text-white [font-style:var(--inter-title-1-semibold-font-style)]">
-                  Get Started - Today
+                  Join the Waitlist
                 </span>
               </Link>
             </Button>

@@ -128,33 +128,25 @@ export const SiteHeader = ({ active = "Home" }: SiteHeaderProps) => {
   const renderCtas = (options?: { fullWidth?: boolean; className?: string }) => {
     const widthClass = options?.fullWidth ? "w-full" : "";
 
+    // Fleet login and sign up are not live yet, so offer the waitlist instead.
+    if (pathname === "/coming-soon") return null;
+
     if (isFleets) {
       return (
-        <>
-          <Button
-            asChild
-            variant="ghost"
-            className={`${ctaClass} ${widthClass} bg-[#f3f4f6] text-[#701e00] hover:bg-[#e5e7eb] hover:text-[#5a1800] ${options?.className ?? ""}`}
+        <Button
+          asChild
+          className={`${ctaClass} ${widthClass} bg-[#701e00] text-white hover:bg-[#5a1800] ${options?.className ?? ""}`}
+        >
+          <Link
+            href="/contact"
+            onClick={() => {
+              trackGa4Event("create_account");
+              closeMobile();
+            }}
           >
-            <Link href="/coming-soon" onClick={closeMobile}>
-              Login
-            </Link>
-          </Button>
-          <Button
-            asChild
-            className={`${ctaClass} ${widthClass} bg-[#701e00] text-white hover:bg-[#5a1800] ${options?.className ?? ""}`}
-          >
-            <Link
-              href="/coming-soon"
-              onClick={() => {
-                trackGa4Event("create_account");
-                closeMobile();
-              }}
-            >
-              Sign Up
-            </Link>
-          </Button>
-        </>
+            Join Waitlist
+          </Link>
+        </Button>
       );
     }
 

@@ -103,7 +103,7 @@ export const ContactFormSection = () => {
               </h1>
               <p className="mt-3 max-w-[460px] font-inter text-[14px] font-normal leading-[1.6] tracking-[0] text-[#667185] sm:text-[15px]">
                 Have questions or need assistance? Our customer support team in{" "}
-                {CONTACT_ADDRESS.display} is here to help — reach out by form,
+                {CONTACT_ADDRESS.display.replace(/\.$/, "")} is here to help — reach out by form,
                 phone, or email.
               </p>
             </header>

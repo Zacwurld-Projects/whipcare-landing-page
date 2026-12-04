@@ -229,14 +229,14 @@ export const FleetsPricingSection = () => {
                     }`}
                   >
                     <Link
-                      href="/coming-soon"
+                      href="/contact"
                       onClick={(event) => {
                         event.stopPropagation();
                         setSelectedTier(tier.id);
                         trackGa4Event("book_service_submit", { tier: tier.id });
                       }}
                     >
-                      Get started
+                      Join the waitlist
                     </Link>
                   </Button>
                 </div>
@@ -312,14 +312,14 @@ export const FleetsPricingSection = () => {
             }`}
           >
             <Link
-              href="/coming-soon"
+              href="/contact"
               onClick={(event) => {
                 event.stopPropagation();
                 setSelectedTier("custom");
                 trackGa4Event("book_service_submit", { tier: "custom" });
               }}
             >
-              Get started
+              Join the waitlist
             </Link>
           </Button>
         </article>
